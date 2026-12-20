@@ -195,7 +195,7 @@ Below is the list of dependencies used by this project and their respective indi
 | **matplotlib**      | 3.11.0      | Matplotlib License (PSF-compatible) |
 | **numpy**           | 2.5.0       | BSD 3-Clause                        |
 | **packaging**       | 26.2        | Apache 2.0 and BSD 2-Clause         |
-| **pillow**          | 12.3.0      | HPND License                        |
+| **pillow**          | 13.0.0      | MIT-CMU License (HPND)              |
 | **pyparsing**       | 3.3.2       | MIT License                         |
 | **python-dateutil** | 2.9.0.post0 | Apache 2.0 and BSD 3-Clause         |
 | **scipy**           | 1.18.0      | BSD 3-Clause                        |
